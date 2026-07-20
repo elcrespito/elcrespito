@@ -13,7 +13,8 @@ I build and evolve production products end-to-end — from React/TypeScript inte
 
 ## Selected work
 
-Featured repositories are pinned on my profile. They highlight product delivery, TypeScript/React engineering, and backend service design.
+- [fastapi-webhook-lab](https://github.com/elcrespito/fastapi-webhook-lab) — FastAPI service for signed webhook intake, idempotent event storage, tests, Docker, and CI
+- Additional production fintech/platform work is maintained in private repositories
 
 ## Technologies
 
